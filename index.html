@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="glass-header" id="mainHeader">
+        <h2 class="logo">TV - Landing Page</h2>
+        <nav>
+            <a href="index.html">Trang chủ</a>
+            <a href="bai01.html">Bài tập 01</a>
+            <a href="bai02.html">Bài tập 02</a>
+            <a href="images">Thư viện ảnh</a>
+            <a href="#contact">Liên hệ</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="left">
+                <h1>Xin chào! Tôi là <span class="highlight">Triệu Vy</span></h1>
+                <p>Sinh viên công nghệ thông tin – yêu thích lập trình web và các công nghệ hiện đại.</p>
+            </div>
+            <img src="images/avatar.png" class="avatar">
+        </section>
+
+        <section class="news-section">
+            <h2>Tin tức</h2>
+            <iframe src="https://kenh14.vn/" class="news-frame"></iframe>
+        </section>
+
+        <section class="about">
+            <h2>Giới thiệu bản thân</h2>
+            <p>Mọi người thường gọi tôi là Ben. Tôi đang học lập trình web và tôi rất thích học môn này vì có thể tự
+                thiết kế trang web theo sở thích của mình hoặc có thể làm trang web cho các doanh nghiệp để thêm thu
+                nhập.</p>
+        </section>
+        <section id="gallery" class="gallery">
+            <h2>Thư viện ảnh</h2>
+
+
+            <img id="bigImageHome" src="images/avatar.png" class="big-img">
+
+
+
+            <div class="thumbs">
+                <img src="images/1.jpeg" onclick="changeImageHome(this)">
+                <img src="images/2.jpeg" onclick="changeImageHome(this)">
+                <img src="images/3.jpeg" onclick="changeImageHome(this)">
+                <img src="images/4.jpeg" onclick="changeImageHome(this)">
+                <img src="images/5.jpeg" onclick="changeImageHome(this)">
+                <img src="images/6.jpeg" onclick="changeImageHome(this)">
+                <img src="images/avatar.png" onclick="changeImageHome(this)">
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contact">
+        <p>© 2025 - Thiết kế bởi Triệu Vy</p>
+        <div class="social">
+            <a href="#">Facebook</a>
+            <a href="#">Github</a>
+            <a href="#">Instagram</a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

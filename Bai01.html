@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tai nghe không dây ABC</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="glass-header" id="productHeader">
+        <h2 class="logo">AirPods Max</h2>
+        <nav>
+            <a href="index.html">Trang chủ</a>
+            <a href="#features">Tính năng</a>
+            <a href="#gallery">Thư viện ảnh</a>
+            <a href="contact.html">Liên hệ</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero-product">
+            <div class="hero-text">
+                <h1>Âm Thanh Vượt Trội - Tự Do Tuyệt Đối</h1>
+                <p>Chống ồn chủ động, chất âm mạnh mẽ, thiết kế thoải mái.</p>
+
+            </div>
+            <img src="images/6.jpeg" class="product-main">
+            <button class="btn">Mua Ngay</button>
+        </section>
+
+        <section id="features" class="features">
+            <h2>Tính năng nổi bật</h2>
+
+            <div class="feature-list">
+                <div class="feature fade-item">
+                    <h3>🎧 Chống ồn chủ động</h3>
+                    <p>Loại bỏ tiếng ồn ngoài môi trường.</p>
+                </div>
+                <div class="feature fade-item">
+                    <h3>🔋 Pin 24 giờ</h3>
+                    <p>Nghe nhạc cả ngày mà không lo gián đoạn.</p>
+                </div>
+                <div class="feature fade-item">
+                    <h3>📶 Bluetooth 5.2</h3>
+                    <p>Kết nối nhanh, ổn định, tiết kiệm pin.</p>
+                </div>
+                <div class="feature fade-item">
+                    <h3>💧 Kháng nước IPX5</h3>
+                    <p>Tập luyện thoải mái, không lo mồ hôi.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery">
+            <h2>Thư viện ảnh</h2>
+
+            <img id="bigImage" src="images/1.jpeg" class="big-img">
+
+            <div class="thumbs">
+                <img src="images/2.jpeg" onclick="changeImage(this)">
+                <img src="images/3.jpeg" onclick="changeImage(this)">
+                <img src="images/4.jpeg" onclick="changeImage(this)">
+                <img src="images/5.jpeg" onclick="changeImage(this)">
+                <img src="images/1.jpeg" onclick="changeImage(this)">
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contact">
+        <p>© 2025 - AirPods Max</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Game đoán số</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">GAME PASTEL</div>
+            <div>
+                <a href="index.html">Trang chủ</a>
+                <a href="bai01.html">Bài tập 01</a>
+            </div>
+        </nav>
+    </header>
+    <!DOCTYPE html>
+    <html lang="vi">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Game đoán số</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body class="game-body">
+
+        <h1>Game đoán số từ 50 - 150</h1>
+
+        <div class="game-box">
+            <input type="number" id="guess" placeholder="Nhập số của bạn">
+            <button onclick="checkGuess()">Đoán</button>
+            <p id="result"></p>
+            <p id="count"></p>
+        </div>
+
+        <div id="confetti"></div>
+
+        <script src="js/main.js"></script>
+        <script>
+            let randomNumber = Math.floor(Math.random() * 101) + 50;
+            let attempts = 0;
+
+            function checkGuess() {
+                const guess = Number(document.getElementById("guess").value);
+                const result = document.getElementById("result");
+                attempts++;
+
+                if (guess < 50 || guess > 150) {
+                    result.textContent = "Số phải từ 50 đến 150!";
+                    return;
+                }
+
+                if (guess > randomNumber) result.textContent = "Quá cao!";
+                else if (guess < randomNumber) result.textContent = "Quá thấp!";
+                else {
+                    result.textContent = "Chính xác!";
+                    document.getElementById("confetti").classList.add("show");
+                }
+
+                document.getElementById("count").textContent = "Số lần thử: " + attempts;
+            }
+        </script>
+
+    </body>
+
+    </html>
+
+
+    <section class="hero">
+        <h1>Game đoán số (50 - 150)</h1>
+        <p>Nhập số bạn đoán và nhận phản hồi!</p>
+
+        <input id="guess" type="number" placeholder="Nhập số...">
+        <button class="btn" onclick="check()">Đoán</button>
+
+        <p id="result" style="margin-top:20px;font-size:20px;color:#ff7eb3;"></p>
+        <p id="countTry" style="margin-top:10px;color:#777;"></p>
+
+        <div id="confetti"></div>
+    </section>
+
+    <footer>© 2025 Game Pastel</footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
